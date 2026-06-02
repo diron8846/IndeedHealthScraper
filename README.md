@@ -196,10 +196,10 @@ This tool is for research and data analysis purposes only. Review Indeed's Terms
 
 ## Author
 
-Your Name
+Diron Mutuku Revival
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: your@email.com
+- GitHub: [@diron8846](https://github.com/diron8846)
+- Email: dironmutukurevival@gmail.com
 
 ## License
 
